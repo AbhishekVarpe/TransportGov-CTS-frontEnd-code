@@ -1,6 +1,7 @@
 import React, { useState } from 'react'
 import { toast } from 'react-toastify'
 import 'bootstrap/dist/css/bootstrap.min.css'
+import ThemeToggle from '../components/ThemeToggle'
 
 const Contact = () => {
   const [formData, setFormData] = useState({
@@ -91,6 +92,7 @@ const Contact = () => {
 
   return (
     <div className="bg-light min-vh-100">
+      <ThemeToggle position="top-right" />
       {/* Hero Section */}
       <section className="py-5" style={{background: 'linear-gradient(135deg, #007bff 0%, #0056b3 100%)'}}>
         <div className="container text-white">
@@ -369,7 +371,103 @@ const Contact = () => {
                   </h2>
                   <div id="faq4" className="accordion-collapse collapse" data-bs-parent="#faqAccordion">
                     <div className="accordion-body">
-                      You can report technical issues using our contact form, email us directly, or call our technical support team.
+                      You can report technical issues using our contact form, email us directly, or call our technical support team. Include details about the issue, your browser/device, and steps to reproduce it.
+                    </div>
+                  </div>
+                </div>
+                <div className="accordion-item">
+                  <h2 className="accordion-header">
+                    <button className="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq5">
+                      How can I book a ticket?
+                    </button>
+                  </h2>
+                  <div id="faq5" className="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                    <div className="accordion-body">
+                      Login to your account, navigate to the Ticket Booking section, select your route, date, and preferred seats, then complete the payment process. You'll receive a confirmation email immediately.
+                    </div>
+                  </div>
+                </div>
+                <div className="accordion-item">
+                  <h2 className="accordion-header">
+                    <button className="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq6">
+                      What is the cancellation policy?
+                    </button>
+                  </h2>
+                  <div id="faq6" className="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                    <div className="accordion-body">
+                      Cancellations made 24 hours before departure are eligible for a full refund minus the cancellation fee. Cancellations within 24 hours are non-refundable. Check our Terms & Conditions for detailed policies.
+                    </div>
+                  </div>
+                </div>
+                <div className="accordion-item">
+                  <h2 className="accordion-header">
+                    <button className="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq7">
+                      How do I reset my password?
+                    </button>
+                  </h2>
+                  <div id="faq7" className="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                    <div className="accordion-body">
+                      Click "Forgot Password" on the login page, enter your registered email or phone number, and follow the instructions sent to you. You can also reset your password from your profile settings.
+                    </div>
+                  </div>
+                </div>
+                <div className="accordion-item">
+                  <h2 className="accordion-header">
+                    <button className="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq8">
+                      Is my personal information secure?
+                    </button>
+                  </h2>
+                  <div id="faq8" className="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                    <div className="accordion-body">
+                      Yes, we use industry-standard encryption and security protocols to protect your personal information. All data is stored securely and we comply with data protection regulations.
+                    </div>
+                  </div>
+                </div>
+                <div className="accordion-item">
+                  <h2 className="accordion-header">
+                    <button className="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq9">
+                      How do I track my ticket or booking?
+                    </button>
+                  </h2>
+                  <div id="faq9" className="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                    <div className="accordion-body">
+                      Log in to your account and go to "My Tickets" section. You can view all your bookings, track real-time vehicle location, and receive notifications about your journey status.
+                    </div>
+                  </div>
+                </div>
+                <div className="accordion-item">
+                  <h2 className="accordion-header">
+                    <button className="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq10">
+                      How can I contact customer support?
+                    </button>
+                  </h2>
+                  <div id="faq10" className="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                    <div className="accordion-body">
+                      You can reach us via email, phone, or through our contact form on this page. Our support team is available 24/7 to assist you with any questions or concerns.
+                    </div>
+                  </div>
+                </div>
+                <div className="accordion-item">
+                  <h2 className="accordion-header">
+                    <button className="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq11">
+                      What should I do if I missed my bus?
+                    </button>
+                  </h2>
+                  <div id="faq11" className="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                    <div className="accordion-body">
+                      Contact our customer support immediately. Depending on availability, you may be able to reschedule your ticket to the next available bus without additional charges.
+                    </div>
+                  </div>
+                </div>
+                <div className="accordion-item">
+                  <h2 className="accordion-header">
+                    <button className="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq12">
+                      Are there group booking discounts available?
+                    </button>
+                  </h2>
+                  <div id="faq12" className="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                    <div className="accordion-body">
+                      Yes! For group bookings of 10 or more passengers, we offer special discounts. Please contact our group booking team for custom quotes and arrangements.
                     </div>
                   </div>
                 </div>

@@ -1,0 +1,174 @@
+/* Theme Toggle Button Styles */
+
+.theme-toggle-btn {
+  background: linear-gradient(135deg, #007bff 0%, #0056b3 100%);
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  color: white;
+  border-radius: 50px;
+  width: 60px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  box-shadow: 0 4px 15px rgba(0, 123, 255, 0.4);
+  z-index: 1000;
+  position: fixed;
+  font-size: 24px;
+}
+
+.theme-toggle-btn:hover {
+  transform: scale(1.1) rotate(10deg);
+  box-shadow: 0 6px 20px rgba(0, 123, 255, 0.6);
+  border-color: rgba(255, 255, 255, 0.5);
+}
+
+.theme-toggle-btn:active {
+  transform: scale(0.95);
+}
+
+/* Position Classes */
+.theme-toggle-top-right {
+  top: 80px;
+  right: 20px;
+}
+
+.theme-toggle-top-left {
+  top: 80px;
+  left: 20px;
+}
+
+.theme-toggle-bottom-right {
+  bottom: 20px;
+  right: 20px;
+}
+
+.theme-toggle-bottom-left {
+  bottom: 20px;
+  left: 20px;
+}
+
+.theme-toggle-inline {
+  position: static;
+  width: auto;
+  height: auto;
+  padding: 8px 16px;
+  border-radius: 25px;
+  font-size: 14px;
+  display: inline-flex;
+  gap: 8px;
+}
+
+.theme-toggle-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  font-size: 20px;
+}
+
+.sun-icon,
+.moon-icon {
+  animation: rotate 0.6s ease-in-out;
+}
+
+@keyframes rotate {
+  0% {
+    opacity: 0;
+    transform: rotate(-180deg);
+  }
+  100% {
+    opacity: 1;
+    transform: rotate(0deg);
+  }
+}
+
+.theme-label {
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* Dark Mode Specific */
+body.dark-mode .theme-toggle-btn {
+  background: linear-gradient(135deg, #ff9500 0%, #ff6b00 100%);
+  box-shadow: 0 4px 15px rgba(255, 150, 0, 0.4);
+  border-color: rgba(255, 255, 255, 0.2);
+}
+
+body.dark-mode .theme-toggle-btn:hover {
+  box-shadow: 0 6px 20px rgba(255, 150, 0, 0.6);
+  border-color: rgba(255, 255, 255, 0.3);
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+  .theme-toggle-btn {
+    width: 50px;
+    height: 50px;
+    font-size: 18px;
+  }
+
+  .theme-toggle-top-right,
+  .theme-toggle-top-left,
+  .theme-toggle-bottom-right,
+  .theme-toggle-bottom-left {
+    top: 70px;
+    right: 10px;
+    bottom: auto;
+    left: auto;
+  }
+
+  .theme-toggle-icon {
+    gap: 4px;
+  }
+
+  .theme-label {
+    display: none;
+  }
+}
+
+@media (max-width: 480px) {
+  .theme-toggle-btn {
+    width: 45px;
+    height: 45px;
+    font-size: 16px;
+    top: 65px;
+    right: 8px;
+  }
+}
+
+/* Tooltip on Hover */
+.theme-toggle-btn[title]::after {
+  content: attr(title);
+  position: absolute;
+  bottom: -40px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(0, 0, 0, 0.8);
+  color: white;
+  padding: 6px 12px;
+  border-radius: 4px;
+  font-size: 12px;
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s ease;
+  z-index: 1001;
+}
+
+.theme-toggle-btn:hover::after {
+  opacity: 1;
+}
+
+/* Theme Transition Effect */
+body {
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+body.dark-mode {
+  background-color: #1a1a1a;
+  color: #ffffff;
+}

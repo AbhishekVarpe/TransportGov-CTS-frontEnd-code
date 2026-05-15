@@ -1,10 +1,12 @@
 import React from 'react'
 import { Link } from 'react-router-dom'
 import 'bootstrap/dist/css/bootstrap.min.css'
+import ThemeToggle from '../components/ThemeToggle'
 
 const Home = () => {
   return (
     <div className="bg-light">
+      <ThemeToggle position="top-right" />
       {/* Hero Section */}
       <section className="bg-gradient-primary text-white py-5" style={{background: 'linear-gradient(135deg, #007bff 0%, #0056b3 100%)'}}>
         <div className="container py-5">
@@ -17,9 +19,6 @@ const Home = () => {
               <div className="d-flex gap-3">
                 <Link to="/login" className="btn btn-light btn-lg fw-bold">
                   Login
-                </Link>
-                <Link to="/register" className="btn btn-outline-light btn-lg fw-bold">
-                  Register
                 </Link>
               </div>
             </div>
@@ -34,7 +33,7 @@ const Home = () => {
           </div>
         </div>
       </section>
-
+ 
       {/* Key Features */}
       <section className="py-5">
         <div className="container">
@@ -79,7 +78,7 @@ const Home = () => {
           </div>
         </div>
       </section>
-
+ 
       {/* User Portals */}
       <section className="py-5 bg-white">
         <div className="container">
@@ -106,7 +105,7 @@ const Home = () => {
                 </div>
               </div>
             </div>
-
+ 
             {/* Officer Dashboard */}
             <div className="col-lg-6">
               <div className="card shadow-sm h-100 border-start border-success border-5">
@@ -128,7 +127,7 @@ const Home = () => {
                 </div>
               </div>
             </div>
-
+ 
             {/* Manager Console */}
             <div className="col-lg-6">
               <div className="card shadow-sm h-100 border-start border-info border-5">
@@ -150,7 +149,7 @@ const Home = () => {
                 </div>
               </div>
             </div>
-
+ 
             {/* Admin Panel */}
             <div className="col-lg-6">
               <div className="card shadow-sm h-100 border-start border-danger border-5">
@@ -175,7 +174,7 @@ const Home = () => {
           </div>
         </div>
       </section>
-
+ 
       {/* Statistics */}
       <section className="py-5" style={{background: 'linear-gradient(135deg, #007bff 0%, #0056b3 100%)'}}>
         <div className="container">
@@ -199,7 +198,7 @@ const Home = () => {
           </div>
         </div>
       </section>
-
+ 
       {/* How It Works */}
       <section className="py-5 bg-white">
         <div className="container">
@@ -236,7 +235,7 @@ const Home = () => {
           </div>
         </div>
       </section>
-
+ 
       {/* CTA Section */}
       <section className="py-5 bg-primary text-white">
         <div className="container text-center">
@@ -255,5 +254,6 @@ const Home = () => {
     </div>
   )
 }
-
+ 
 export default Home
+ 

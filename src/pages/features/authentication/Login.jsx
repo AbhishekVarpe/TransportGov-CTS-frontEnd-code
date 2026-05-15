@@ -4,6 +4,7 @@ import { loginUser } from '../../../redux/slices/authSlice';
 import { useNavigate, Link } from 'react-router-dom';
 import { toast } from 'react-toastify';
 import 'bootstrap/dist/css/bootstrap.min.css';
+import ThemeToggle from '../../../components/ThemeToggle';
 
 //Login form page. This will be a simple form with fields for phone number and password, and a submit button.
 //use boostrap classes for styling and form validation. On submit, it will dispatch the loginUser action and handle loading and error states.
@@ -70,7 +71,17 @@ function Login() {
       toast.success('Login successful!');
       navigate('/dashboard');
     } else if (loginUser.rejected.match(result)) {
-      toast.error(result.payload || 'Login failed. Please try again.');
+      // Check if error is related to PENDING status
+      const errorMessage = result.payload || 'Login failed. Please try again.';
+      if (errorMessage.includes('PENDING') || errorMessage.includes('pending') || errorMessage.includes('approval')) {
+        toast.warning('⏳ Your account is awaiting admin approval. Please check back later.');
+      } else if (errorMessage.includes('SUSPENDED')) {
+        toast.error('❌ Your account has been suspended.');
+      } else if (errorMessage.includes('INACTIVE')) {
+        toast.error('❌ Your account is inactive.');
+      } else {
+        toast.error(errorMessage);
+      }
     }
   };
 
@@ -83,6 +94,7 @@ function Login() {
 
   return (
     <div className="d-flex justify-content-center align-items-center min-vh-100 bg-light">
+      <ThemeToggle position="top-right" />
       <div className="card shadow-lg" style={{ width: '100%', maxWidth: '450px' }}>
         <div className="card-body p-5">
           <h2 className="card-title text-center mb-4 fw-bold text-primary">TranspoGov Login</h2>
@@ -149,7 +161,7 @@ function Login() {
           <div className="text-center">
             <p className="text-muted mb-0">
               Don't have an account?{' '}
-              <Link to="/register" className="text-primary fw-semibold text-decoration-none">
+              <Link to="/signup-selection" className="text-primary fw-semibold text-decoration-none">
                 Sign up here
               </Link>
             </p>

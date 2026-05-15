@@ -168,14 +168,14 @@ const AuditsList = () => {
                 >
                   <FaEdit /> Edit
                 </Button>
-                <Button
+                {/* <Button
                   variant="danger"
                   size="sm"
                   onClick={() => handleDeleteClick(audit.id)}
                   title="Delete"
                 >
                   <FaTrash /> Delete
-                </Button>
+                </Button> */}
               </td>
             </tr>
           ))}

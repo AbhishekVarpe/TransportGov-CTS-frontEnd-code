@@ -1,0 +1,231 @@
+/* Global Dark Mode Styles */
+
+/* Apply to all dashboard components */
+body.dark-mode {
+  background-color: #1a1a1a;
+  color: #ffffff;
+}
+
+body.dark-mode * {
+  transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
+
+/* Bootstrap Components in Dark Mode */
+body.dark-mode .container,
+body.dark-mode .container-fluid {
+  background-color: #1a1a1a;
+  color: #ffffff;
+}
+
+body.dark-mode .btn-primary {
+  background-color: #0056b3;
+  border-color: #0056b3;
+}
+
+body.dark-mode .btn-primary:hover {
+  background-color: #003d82;
+  border-color: #003d82;
+}
+
+body.dark-mode .card {
+  background-color: #2d2d2d;
+  border-color: #404040;
+  color: #ffffff;
+}
+
+body.dark-mode .table {
+  color: #ffffff;
+  border-color: #404040;
+}
+
+body.dark-mode .table thead th {
+  background-color: #1a1a1a;
+  color: #ffffff;
+  border-color: #404040;
+}
+
+body.dark-mode .table tbody tr:hover {
+  background-color: #363636;
+}
+
+body.dark-mode .form-control {
+  background-color: #363636;
+  border-color: #404040;
+  color: #ffffff;
+}
+
+body.dark-mode .form-control:focus {
+  background-color: #363636;
+  border-color: #0056b3;
+  color: #ffffff;
+}
+
+body.dark-mode .form-select {
+  background-color: #363636;
+  border-color: #404040;
+  color: #ffffff;
+}
+
+body.dark-mode .form-select:focus {
+  background-color: #363636;
+  border-color: #0056b3;
+  color: #ffffff;
+}
+
+body.dark-mode .nav-tabs {
+  border-color: #404040;
+}
+
+body.dark-mode .nav-tabs .nav-link {
+  color: #b0b0b0;
+}
+
+body.dark-mode .nav-tabs .nav-link.active {
+  background-color: #2d2d2d;
+  border-color: #404040 #404040 transparent;
+  color: #ffffff;
+}
+
+body.dark-mode .modal-content {
+  background-color: #2d2d2d;
+  color: #ffffff;
+}
+
+body.dark-mode .modal-header {
+  border-color: #404040;
+}
+
+body.dark-mode .modal-footer {
+  border-color: #404040;
+}
+
+body.dark-mode .btn-secondary {
+  background-color: #555555;
+  border-color: #555555;
+}
+
+body.dark-mode .btn-secondary:hover {
+  background-color: #666666;
+  border-color: #666666;
+}
+
+body.dark-mode .alert-info {
+  background-color: #1a3f5c;
+  color: #b0d4e8;
+  border-color: #2d5a7b;
+}
+
+body.dark-mode .alert-success {
+  background-color: #1a3f1a;
+  color: #b0e8b0;
+  border-color: #2d5c2d;
+}
+
+body.dark-mode .alert-warning {
+  background-color: #5c3f1a;
+  color: #e8d4b0;
+  border-color: #7b5a2d;
+}
+
+body.dark-mode .alert-danger {
+  background-color: #5c1a1a;
+  color: #e8b0b0;
+  border-color: #7b2d2d;
+}
+
+body.dark-mode .dropdown-menu {
+  background-color: #2d2d2d;
+  border-color: #404040;
+}
+
+body.dark-mode .dropdown-item {
+  color: #b0b0b0;
+}
+
+body.dark-mode .dropdown-item:hover,
+body.dark-mode .dropdown-item:focus {
+  background-color: #404040;
+  color: #ffffff;
+}
+
+body.dark-mode .pagination .page-link {
+  background-color: #2d2d2d;
+  border-color: #404040;
+  color: #b0b0b0;
+}
+
+body.dark-mode .pagination .page-link:hover {
+  background-color: #404040;
+  border-color: #404040;
+  color: #ffffff;
+}
+
+body.dark-mode .pagination .page-item.active .page-link {
+  background-color: #0056b3;
+  border-color: #0056b3;
+}
+
+body.dark-mode .breadcrumb {
+  background-color: #2d2d2d;
+  border-color: #404040;
+}
+
+body.dark-mode .breadcrumb-item {
+  color: #b0b0b0;
+}
+
+body.dark-mode .breadcrumb-item.active {
+  color: #ffffff;
+}
+
+body.dark-mode h1,
+body.dark-mode h2,
+body.dark-mode h3,
+body.dark-mode h4,
+body.dark-mode h5,
+body.dark-mode h6 {
+  color: #ffffff;
+}
+
+body.dark-mode a {
+  color: #66b3ff;
+}
+
+body.dark-mode a:hover {
+  color: #99ccff;
+}
+
+body.dark-mode hr {
+  border-color: #404040;
+}
+
+/* Scrollbar styling for dark mode */
+body.dark-mode ::-webkit-scrollbar {
+  width: 10px;
+}
+
+body.dark-mode ::-webkit-scrollbar-track {
+  background: #1a1a1a;
+}
+
+body.dark-mode ::-webkit-scrollbar-thumb {
+  background: #555555;
+  border-radius: 5px;
+}
+
+body.dark-mode ::-webkit-scrollbar-thumb:hover {
+  background: #777777;
+}
+
+/* Input placeholders */
+body.dark-mode ::placeholder {
+  color: #999999 !important;
+}
+
+body.dark-mode :-ms-input-placeholder {
+  color: #999999 !important;
+}
+
+body.dark-mode ::-ms-input-placeholder {
+  color: #999999 !important;
+}

@@ -7,6 +7,7 @@ import UserDashboard from './dashboards/UserDashboard'
 const Dashboard = () => {
   const { role, isAuthenticated } = useRole()
   console.log("User role in Dashboard:", role)
+  
 
   if (!isAuthenticated) {
     return <div className="alert alert-warning">Please log in</div>

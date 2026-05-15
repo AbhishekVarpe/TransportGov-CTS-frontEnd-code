@@ -16,10 +16,10 @@ export const createRoute = async (routeData) => {
 
 export const updateRoute = async (routeID, routeData) => {
 	if (!routeID) {
-		console.error('❌ updateRoute called with missing routeID')
+		console.error(' updateRoute called with missing routeID')
 		throw new Error('Route ID is required for update')
 	}
-	console.log('📝 API: updateRoute', { routeID, routeData })
+	console.log(' API: updateRoute', { routeID, routeData })
 	return api.put(`/route/${routeID}`, routeData)
 }
 
@@ -46,4 +46,14 @@ export const updateSchedule = async (scheduleID, scheduleData) => {
 
 export const deleteSchedule = async (scheduleID) => {
 	return api.delete(`/schedule/${scheduleID}`)
+}
+
+// Get fare for a specific route
+export const getRouteFare = async (routeId) => {
+  return api.get(`/route/${routeId}`)
+}
+
+// Get routes by type
+export const getRoutesByType = async (type) => {
+  return api.get(`/route/type/${type}`)
 }
